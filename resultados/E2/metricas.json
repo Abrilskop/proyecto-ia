@@ -1,0 +1,37 @@
+{
+  "f1_macro_por_idioma": {
+    "es": 0.736,
+    "en": 0.726
+  },
+  "experimento": "E2",
+  "descripcion": "XLM-RoBERTa congelado (multilingue)",
+  "embeddings": "xlmr_texto",
+  "etiquetas": "suaves",
+  "epocas": 22,
+  "segundos_entrenamiento": 2.05,
+  "ms_inferencia_cabeza_por_texto": 0.0001,
+  "T1_sexismo": {
+    "f1_macro": 0.7346,
+    "f1_positiva": 0.6925,
+    "precision": 0.6541,
+    "recall": 0.7357,
+    "ece": 0.076
+  },
+  "T2_directo": {
+    "f1_macro": 0.7431,
+    "n_textos": 473
+  },
+  "aprendizaje_con_desacuerdo": {
+    "spearman_p_vs_soft": 0.6607
+  },
+  "triaje": {
+    "tau1": 0.33,
+    "tau2": 0.7,
+    "pct_verde": 31.7,
+    "pct_amarilla_revision": 55.3,
+    "pct_roja": 13.0,
+    "f1_macro_zonas_automaticas": 0.8577,
+    "desacuerdo_humano_medio_amarilla": 0.2356,
+    "desacuerdo_humano_medio_automaticas": 0.1504
+  }
+}

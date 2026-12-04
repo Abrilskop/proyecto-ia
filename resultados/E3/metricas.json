@@ -1,0 +1,37 @@
+{
+  "f1_macro_por_idioma": {
+    "es": 0.7621,
+    "en": 0.7376
+  },
+  "experimento": "E3",
+  "descripcion": "XLM-T congelado (multilingue, tweets)",
+  "embeddings": "twxlmr_texto",
+  "etiquetas": "suaves",
+  "epocas": 13,
+  "segundos_entrenamiento": 1.24,
+  "ms_inferencia_cabeza_por_texto": 0.0001,
+  "T1_sexismo": {
+    "f1_macro": 0.7521,
+    "f1_positiva": 0.7141,
+    "precision": 0.671,
+    "recall": 0.7632,
+    "ece": 0.0821
+  },
+  "T2_directo": {
+    "f1_macro": 0.7337,
+    "n_textos": 473
+  },
+  "aprendizaje_con_desacuerdo": {
+    "spearman_p_vs_soft": 0.6724
+  },
+  "triaje": {
+    "tau1": 0.38,
+    "tau2": 0.7,
+    "pct_verde": 38.9,
+    "pct_amarilla_revision": 44.0,
+    "pct_roja": 17.2,
+    "f1_macro_zonas_automaticas": 0.8492,
+    "desacuerdo_humano_medio_amarilla": 0.2463,
+    "desacuerdo_humano_medio_automaticas": 0.1592
+  }
+}

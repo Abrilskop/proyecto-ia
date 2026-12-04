@@ -1,0 +1,5 @@
+Exp,Descripcion,F1 macro T1,F1 T1 (+),ECE,F1 macro T2 (directo),Spearman vs soft,F1 es,F1 en,% revision
+E1,BETO congelado (solo espanol),0.694,0.6425,0.0838,0.6955,0.5931,0.7118,0.6649,71.7
+E2,XLM-RoBERTa congelado (multilingue),0.7346,0.6925,0.076,0.7431,0.6607,0.736,0.726,55.3
+E3,"XLM-T congelado (multilingue, tweets)",0.7521,0.7141,0.0821,0.7337,0.6724,0.7621,0.7376,44.0
+E4,Igual que E3 pero etiquetas duras,0.744,0.6743,0.0408,0.7421,0.6681,0.7672,0.7091,45.7
