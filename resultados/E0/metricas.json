@@ -1,0 +1,12 @@
+{
+  "experimento": "E0",
+  "descripcion": "Zero-shot MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "T1_sexismo": {
+    "f1_macro": 0.5727,
+    "f1_positiva": 0.6067,
+    "precision": 0.4792,
+    "recall": 0.8266
+  },
+  "ms_por_texto": 1.95,
+  "vram_pico_gb": 1.28
+}
