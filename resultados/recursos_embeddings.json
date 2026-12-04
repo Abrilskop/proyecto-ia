@@ -1,0 +1,26 @@
+{
+  "beto_texto": {
+    "modelo": "dccuchile/bert-base-spanish-wwm-cased",
+    "parametros_millones": 109.9,
+    "segundos_totales": 4.9,
+    "ms_por_texto": 0.61,
+    "vram_pico_gb": 0.86,
+    "dimension": 768
+  },
+  "xlmr_texto": {
+    "modelo": "FacebookAI/xlm-roberta-base",
+    "parametros_millones": 278.0,
+    "segundos_totales": 4.2,
+    "ms_por_texto": 0.53,
+    "vram_pico_gb": 1.53,
+    "dimension": 768
+  },
+  "twxlmr_texto": {
+    "modelo": "cardiffnlp/twitter-xlm-roberta-base",
+    "parametros_millones": 278.0,
+    "segundos_totales": 4.2,
+    "ms_por_texto": 0.52,
+    "vram_pico_gb": 1.53,
+    "dimension": 768
+  }
+}
