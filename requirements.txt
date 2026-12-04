@@ -1,0 +1,11 @@
+torch  # instalar con: uv pip install torch --index-url https://download.pytorch.org/whl/cu128
+transformers
+sentencepiece
+protobuf
+tiktoken
+scikit-learn
+scipy
+pandas
+matplotlib
+seaborn
+gradio

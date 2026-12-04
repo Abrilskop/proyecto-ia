@@ -1,0 +1,9 @@
+# El dataset EXIST NO se puede redistribuir
+datos/
+cache/
+herramientas/
+.venv/
+.vscode/
+*.pt
+*.npy
+__pycache__/
