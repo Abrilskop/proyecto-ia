@@ -1,0 +1,49 @@
+Total de tweets: 7958
+
+Tweets por idioma:
+idioma
+es    4209
+en    3749
+
+% sexista por idioma:
+sexista     0     1
+idioma             
+en       64.5  35.5
+es       56.7  43.3
+
+% directo dentro de los sexistas:
+directo     0     1
+idioma             
+en       55.4  44.6
+es       55.8  44.2
+
+Palabras por tweet:
+         count  mean   std  min   25%   50%   75%   max
+idioma                                                 
+en      3749.0  28.1  14.1  3.0  16.0  26.0  40.0  78.0
+es      4209.0  28.3  13.4  4.0  16.0  27.0  40.0  64.0
+
+Tweets segun cuantos anotadores (de 6) vieron sexismo:
+idioma     en   es
+votos_si          
+0         874  763
+1         624  607
+2         485  493
+3         435  525
+4         491  563
+5         455  665
+6         385  593
+
+Unanimes (0 o 6 votos): 32.9% | Empates 3-3: 12.1% | Zona ambigua (2-4 votos): 37.6%
+
+% de votos 'sexista' por genero del anotador:
+genero
+F    45.9
+M    45.2
+
+Particiones (filas) x sexista (columnas):
+sexista       0     1
+particion            
+test        721   473
+train      3364  2206
+val         721   473
