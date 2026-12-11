@@ -1,0 +1,92 @@
+{
+  "modelo": "E3 (XLM-T congelado, etiquetas suaves)",
+  "n_test": 1194,
+  "matriz_confusion": {
+    "VN": 544,
+    "FP": 177,
+    "FN": 112,
+    "VP": 361,
+    "tasa_falsos_positivos": 0.2455,
+    "tasa_falsos_negativos": 0.2368
+  },
+  "error_segun_acuerdo": {
+    "tasa_error_unanimes": 0.0895,
+    "tasa_error_ambiguos_2a4": 0.4128,
+    "pct_errores_en_zona_ambigua": 0.6471,
+    "por_votos": {
+      "0": {
+        "n": 243,
+        "tasa_error": 0.0905
+      },
+      "1": {
+        "n": 195,
+        "tasa_error": 0.159
+      },
+      "2": {
+        "n": 135,
+        "tasa_error": 0.3852
+      },
+      "3": {
+        "n": 148,
+        "tasa_error": 0.4865
+      },
+      "4": {
+        "n": 170,
+        "tasa_error": 0.3706
+      },
+      "5": {
+        "n": 166,
+        "tasa_error": 0.2229
+      },
+      "6": {
+        "n": 137,
+        "tasa_error": 0.0876
+      }
+    }
+  },
+  "errores_por_idioma": {
+    "en": {
+      "n": 563,
+      "f1_macro": 0.7376,
+      "tasa_FP": 0.2397,
+      "tasa_FN": 0.265
+    },
+    "es": {
+      "n": 631,
+      "f1_macro": 0.7621,
+      "tasa_FP": 0.2514,
+      "tasa_FN": 0.2161
+    }
+  },
+  "perspectiva_genero": {
+    "n_tweets": 1194,
+    "pct_tweets_donde_mujeres_y_hombres_discrepan": 0.2286,
+    "pct_votos_sexista_anotadoras": 0.4528,
+    "pct_votos_sexista_anotadores": 0.452,
+    "f1_macro_vs_mayoria_anotadoras": 0.737,
+    "f1_macro_vs_mayoria_anotadores": 0.7358,
+    "spearman_p_vs_anotadoras": 0.6115,
+    "spearman_p_vs_anotadores": 0.6047,
+    "cuando_discrepan_el_modelo_coincide_con_anotadoras": 0.5018
+  },
+  "calibracion_H2": {
+    "E3": {
+      "ece_vs_etiqueta_dura": 0.0821,
+      "ece_vs_etiqueta_suave": 0.0201,
+      "brier_vs_suave": 0.0654,
+      "entropia_cruzada_vs_suave": 0.5734,
+      "temperatura_T": 0.65,
+      "ece_vs_dura_tras_T": 0.0595,
+      "ece_vs_suave_tras_T": 0.0524
+    },
+    "E4": {
+      "ece_vs_etiqueta_dura": 0.0408,
+      "ece_vs_etiqueta_suave": 0.0863,
+      "brier_vs_suave": 0.0739,
+      "entropia_cruzada_vs_suave": 0.5991,
+      "temperatura_T": 0.95,
+      "ece_vs_dura_tras_T": 0.0407,
+      "ece_vs_suave_tras_T": 0.0931
+    }
+  }
+}
