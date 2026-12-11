@@ -20,3 +20,15 @@ Ver comandos con `uv` en este README del equipo; después, en cada sesión: `. .
 | Baseline zero-shot E0 | `python src/04_baseline_zeroshot.py` | `resultados/E0/` |
 
 Semilla fija: 42. Partición 70/15/15 de training+dev oficiales, estratificada por idioma y etiqueta.
+
+| Análisis de errores, sesgos y calibración | `python src/05_analisis.py` | `resultados/analisis/` |
+
+## Demostración en vivo
+https://proyecto-ia-entregableii.streamlit.app — simulador de red social con código QR (el público comenta desde el
+celular y el moderador decide en vivo), análisis de un tweet con explicación por palabras y cola de moderación.
+Código en `demo/streamlit_app.py`.
+
+## Entregables
+- `docs/Informe_Final_SIS070_EXIST.docx` (y PDF): informe final de investigación formativa (APA 7).
+- `docs/poster_SIS070_EXIST2025_A1.pdf`: póster técnico en inglés.
+- `papers/<apellido>/`: fichas de análisis de papers de cada integrante.

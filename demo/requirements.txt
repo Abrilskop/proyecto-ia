@@ -4,4 +4,6 @@ transformers
 sentencepiece
 protobuf
 numpy
-streamlit
+pandas
+streamlit>=1.50
+segno
